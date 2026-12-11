@@ -125,10 +125,5 @@ page 3
 <img width="412" height="828" alt="WhatsApp Image 2026-12-10 at 8 35 44 PM" src="https://github.com/user-attachments/assets/130df827-dcf3-4efb-b78a-2b4a6c80b2e7" />
 <img width="431" height="786" alt="WhatsApp Image 2026-12-10 at 8 36 01 PM" src="https://github.com/user-attachments/assets/fbc7804a-adf5-444c-8b02-f4b67689dc29" />
 
-
-
-
-
-
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
